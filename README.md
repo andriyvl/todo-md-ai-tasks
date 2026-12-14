@@ -65,4 +65,4 @@ Keep a task for yourself with `#manual` in its text. Flag one as important with 
 - The agent works without asking for every step, at the permission level you choose during setup. It's told never to push, deploy or tick your checkboxes, but don't give it credentials it doesn't need.
 - The TODO.md app for iPhone and Mac reads the same markdown files and shows these flags as coloured chips, so you can hand over tasks and follow them from your phone: [todo-md.devviy.com](https://todo-md.devviy.com).
 
-Made by Andriy Viychuk.
+Built by [devviy.com](https://devviy.com).
